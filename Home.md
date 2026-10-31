@@ -1,28 +1,8 @@
-# Tissue
-![cover](http://alessandrozomparelli.com/tissue/Tissue%20-%20Cover.png)
-Tissue - Blender's add-on for computational design by Co-de-iT
-http://www.co-de-it.com/wordpress/code/blender-tissue
+# Tissue documentation has moved
 
-### Blender 2.79
+The documentation is now in the repository: **[docs](https://github.com/alessandro-zomparelli/tissue/tree/master/docs)**
 
-Official version (master): https://github.com/alessandro-zomparelli/tissue/archive/master.zip
-
-Latest development version (dev1): https://github.com/alessandro-zomparelli/tissue/tree/dev1
-(Includes animatable Tessellation)
-
-### Blender 2.80
-
-Latest development version (b280-dev): https://github.com/alessandro-zomparelli/tissue/tree/b280-dev
-(Includes animatable Tessellation and Patch method)
-
-
-
-### Installation:
-
-1. Start Blender. Open User Preferences, the addons tab 
-2. Click "install from file" and point Blender at the downloaded zip
-3. Activate Tissue add-on from user preferences
-3. Save user preferences if you want to have it on at startup.
+It covers Tessellate, Dual Mesh, the Weight and Color tools, and links to all the video tutorials.
 
 
 ### Contribute
@@ -37,21 +17,3 @@ Alessandro
 [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ARSDJWXVFZ346)
 
 <a href="https://www.patreon.com/bePatron?u=26421972" target="_blank"><img src="https://c5.patreon.com/external/logo/become_a_patron_button@2x.png" alt="Become a Patreon" width=200px></a>
-
-## Tissue Tools
-
-![image](http://alessandrozomparelli.com/tissue/Tissue%20Tools.jpg)
-
-[Tissue Tools](https://github.com/alessandro-zomparelli/tissue/wiki/Tissue-Tools)
-
-## Weight Tools
-
-![image](http://alessandrozomparelli.com/tissue/Tissue%20Tools%20-%20Weight%20Paint.jpg)
-
-[Weight Tools](https://github.com/alessandro-zomparelli/tissue/wiki/Weight-Tools)
-
-## Color Tools
-
-![image](http://alessandrozomparelli.com/tissue/Tissue%20Tools%20-%20Verte%20Paint.jpg)
-
-[Color Tools](https://github.com/alessandro-zomparelli/tissue/wiki/Color-Tools)
